@@ -1289,5 +1289,9 @@
   {"artist": "Zaz", "album": "Effet Miroir", "year": 2018, "rating": 6.0, "origin": "France 🇫🇷"},
   {"artist": "Zaz", "album": "Isa", "year": 2021, "rating": 6.0, "origin": "France 🇫🇷"},
   {"artist": "Zee", "album": "Identity", "year": 1984, "rating": 5.0, "origin": "England 🏴󠁧󠁢󠁥󠁮󠁧󠁿"},
-  {"artist": "Эпидемия", "album": "Эльфийская рукопись", "year": 2004, "rating": 6.0, "origin": "Russia 🇷🇺"}
+  {"artist": "Эпидемия", "album": "Эльфийская рукопись", "year": 2004, "rating": 6.0, "origin": "Russia 🇷🇺"},
+  {"artist": "City of the Sun", "album": "To the Sun and All the Cities in Between", "year": 2016, "rating": 7.0, "origin": "United States 🇺🇸"},
+  {"artist": "City of the Sun", "album": "City of the Sun", "year": 2020, "rating": 7.0, "origin": "United States 🇺🇸"},
+  {"artist": "City of the Sun", "album": "Segunda Alma", "year": 2022, "rating": 5.0, "origin": "United States 🇺🇸"},
+  {"artist": "City of the Sun", "album": "Under the Moon", "year": 2026, "rating": 6.0, "origin": "United States 🇺🇸"}
 ]
